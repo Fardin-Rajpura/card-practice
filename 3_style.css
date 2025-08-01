@@ -5,9 +5,11 @@ body{
 
 .columA{ 
     border: 2px solid black;
+    border-radius: 10px;
     width: 180px;
     margin: 50PX;
     transition: 1s;
+    overflow: hidden;
 
 }
 
@@ -32,10 +34,11 @@ h2{
 
 .columB{
      border: 2px solid black;
+     border-radius: 10px;
     width: 180px;
     margin: 50PX;
     transition: 1s;
-    
+    overflow: hidden;
 }
 
 .columB:hover{
@@ -45,9 +48,11 @@ border: 2px solid black;
 
 .columC{
     border: 2px solid black;
+    border-radius: 10px;
     width: 180px;
     margin: 50PX;
     transition: 1s;
+    overflow: hidden;
 }
 
 .columC:hover{
